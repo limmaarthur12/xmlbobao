@@ -1,0 +1,1 @@
+<Papagaio xmlns="http://schemas.datacontract.org/2004/07/ZoologicoDigital" xmlns:i="http://www.w3.org/2001/XMLSchema-instance"><Nome>Loro José</Nome><PodeVoar>true</PodeVoar><VocabularioConhecido xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays"><a:string>Olá</a:string><a:string>Bom dia</a:string><a:string>Tchau</a:string></VocabularioConhecido></Papagaio>
